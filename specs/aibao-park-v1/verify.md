@@ -10,7 +10,7 @@
 - `POST /api/pokes`：HTTP `200`，返回最新互戳次数
 
 ## 3. Playwright 移动端验收（`390x844`）
-- 身份选择页 → 点击「我是小朴」→ 进入首页「我们」（95 天倒计时、首尔/示例城市双卡实时时间与天气、时差标签、戳一戳）
+- 身份选择页 → 点击「我是小朴」→ 进入首页「我们」（95 天倒计时、首尔/上海双卡实时时间与天气、时差标签、戳一戳）
 - 切换「食记」Tab 与「一起」Tab 渲染正常
 - `browser_console_messages`：`Total messages: 0 (Errors: 0, Warnings: 0)`
 - `browser_network_requests`：全部 HTTP `200 OK`

@@ -10,7 +10,7 @@
 - `app_settings (key TEXT PRIMARY KEY, value TEXT NOT NULL)`
   - 种子键：`anniversary_date='2026-08-26'`, `next_meet_date='2026-12-19'`, `next_meet_label='下次见面'`
 - `members (id TEXT PRIMARY KEY, name TEXT, city TEXT, timezone TEXT, lat REAL, lng REAL, temp REAL, weather_code INTEGER, is_day INTEGER, status TEXT, status_note TEXT, updated_at TEXT)`
-  - 种子成员：`me`（小朴，首尔 `Asia/Seoul`）、`partner`（爱宝，示例城市 `Asia/Shanghai`）
+  - 种子成员：`me`（小朴，首尔 `Asia/Seoul`）、`partner`（爱宝，上海 `Asia/Shanghai`）
 - `pokes (id INTEGER PRIMARY KEY AUTOINCREMENT, from_id TEXT, message TEXT, created_at TEXT)`
 - `meal_posts (id INTEGER PRIMARY KEY AUTOINCREMENT, member_id TEXT, photo_url TEXT, caption TEXT, place_name TEXT, place_address TEXT, lat REAL, lng REAL, created_at TEXT)`
 - `meal_comments (id INTEGER PRIMARY KEY AUTOINCREMENT, post_id INTEGER, member_id TEXT, content TEXT, created_at TEXT)`

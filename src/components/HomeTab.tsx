@@ -46,7 +46,7 @@ interface PokeParticle {
 
 const QUICK_CITIES = [
   { city: '首尔', lat: 37.5665, lng: 126.978, timezone: 'Asia/Seoul' },
-  { city: '示例城市', lat: 22.817, lng: 108.3665, timezone: 'Asia/Shanghai' },
+  { city: '上海', lat: 22.817, lng: 108.3665, timezone: 'Asia/Shanghai' },
   { city: '北京', lat: 39.9042, lng: 116.4074, timezone: 'Asia/Shanghai' },
   { city: '上海', lat: 31.2304, lng: 121.4737, timezone: 'Asia/Shanghai' },
   { city: '广州', lat: 23.1291, lng: 113.2644, timezone: 'Asia/Shanghai' },
@@ -533,7 +533,7 @@ export function HomeTab({
                   type="text"
                   value={meetLabelInput}
                   onChange={(e) => setMeetLabelInput(e.target.value)}
-                  placeholder="例如：寒假回示例城市见面"
+                  placeholder="例如：寒假回上海见面"
                   className="mt-1 w-full rounded-xl border border-[#E2E3E8] bg-[#F2F3F5] px-3 py-2 text-[#18191B]"
                 />
               </label>

@@ -63,7 +63,7 @@ const DEMO_MEAL_SVG_2 = makeSvgDataUri(`
   <path d="M335 280 Q400 220 465 280" stroke="#9E6367" stroke-width="10" fill="none" stroke-linecap="round"/>
   <circle cx="368" cy="252" r="12" fill="#4F5D57"/>
   <circle cx="432" cy="252" r="12" fill="#4F5D57"/>
-  <text x="400" y="520" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#18191B">示例城市 · 老友粉配冰豆浆</text>
+  <text x="400" y="520" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#18191B">上海 · 老友粉配冰豆浆</text>
 </svg>
 `);
 
@@ -82,7 +82,7 @@ const DEMO_CHRONICLE_SVG = makeSvgDataUri(`
   <line x1="160" y1="90" x2="290" y2="170" stroke="#F2EBEB" stroke-width="2" opacity="0.55"/>
   <rect x="200" y="185" width="400" height="150" rx="20" fill="#FAFAFB" fill-opacity="0.12" stroke="#FAFAFB" stroke-opacity="0.25"/>
   <text x="400" y="252" text-anchor="middle" font-family="serif" font-size="34" fill="#FAFAFB">爱宝乐园 v1.0.0</text>
-  <text x="400" y="295" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#D2D5DD">首尔 ⇄ 示例城市 · 专属双人 PWA 正式启用</text>
+  <text x="400" y="295" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#D2D5DD">首尔 ⇄ 上海 · 专属双人 PWA 正式启用</text>
 </svg>
 `);
 
@@ -124,7 +124,7 @@ function createInitialState(): DemoState {
       {
         id: 'partner',
         name: '爱宝',
-        city: '示例城市',
+        city: '上海',
         timezone: 'Asia/Shanghai',
         lat: 22.817,
         lng: 108.3665,
@@ -154,7 +154,7 @@ function createInitialState(): DemoState {
         {
           id: 2,
           from_id: 'partner',
-          message: '示例城市天气超好，等放假一起去吃老友粉！',
+          message: '上海天气超好，等放假一起去吃老友粉！',
           created_at: oneHourAgoIso,
         },
       ],
@@ -235,7 +235,7 @@ function createInitialState(): DemoState {
       {
         id: 41,
         speaker: 'me',
-        content: '首尔和示例城市只差一小时，想你没有时差',
+        content: '首尔和上海只差一小时，想你没有时差',
         created_at: yesterdayIso,
       },
       {
@@ -269,7 +269,7 @@ function createInitialState(): DemoState {
         tag: 'FEAT',
         event_date: formatOffsetDate(-15),
         title: '接入中韩双引擎地图与实时天气',
-        content: '无论首尔还是示例城市，定位与餐厅打卡都能一键直达 Apple Maps。',
+        content: '无论首尔还是上海，定位与餐厅打卡都能一键直达 Apple Maps。',
         photo_url: '',
         created_by: 'partner',
         created_at: yesterdayIso,
@@ -324,19 +324,19 @@ export function resetDemoData(): BootstrapPayload {
 
 const CITY_PRESETS: Record<string, { timezone: string; temp: number; lat: number; lng: number }> = {
   首尔: { timezone: 'Asia/Seoul', temp: 8, lat: 37.5665, lng: 126.978 },
-  示例城市: { timezone: 'Asia/Shanghai', temp: 21, lat: 22.817, lng: 108.3665 },
+  上海: { timezone: 'Asia/Shanghai', temp: 21, lat: 22.817, lng: 108.3665 },
   北京: { timezone: 'Asia/Shanghai', temp: 5, lat: 39.9042, lng: 116.4074 },
   上海: { timezone: 'Asia/Shanghai', temp: 14, lat: 31.2304, lng: 121.4737 },
   东京: { timezone: 'Asia/Tokyo', temp: 12, lat: 35.6762, lng: 139.6503 },
 };
 
 const DEMO_PLACES: PlaceCandidate[] = [
-  { name: 'Example University明伦校区', address: '서울특별시 종로구 성균관로 25-2', lat: 37.5882, lng: 126.9937 },
+  { name: 'Business Administration明伦校区', address: '서울특별시 종로구 성균관로 25-2', lat: 37.5882, lng: 126.9937 },
   { name: '明洞韩牛烤肉', address: '서울특별시 중구 명동길 35', lat: 37.5636, lng: 126.9849 },
   { name: '弘大延南洞咖啡厅', address: '서울특별시 마포구 연남동 228', lat: 37.5618, lng: 126.9255 },
-  { name: '示例城市中山路老友粉', address: 'Example City市兴宁区中山路 66 号', lat: 22.8152, lng: 108.3168 },
-  { name: '示例城市青秀山风景区', address: 'Example City市青秀区凤岭南路 6-6 号', lat: 22.7905, lng: 108.3902 },
-  { name: '示例城市万象城', address: 'Example City市青秀区民族大道 136 号', lat: 22.8117, lng: 108.3965 },
+  { name: '上海中山路老友粉', address: 'Example City市兴宁区中山路 66 号', lat: 22.8152, lng: 108.3168 },
+  { name: '上海青秀山风景区', address: 'Example City市青秀区凤岭南路 6-6 号', lat: 22.7905, lng: 108.3902 },
+  { name: '上海万象城', address: 'Example City市青秀区民族大道 136 号', lat: 22.8117, lng: 108.3965 },
 ];
 
 export const demoApi = {

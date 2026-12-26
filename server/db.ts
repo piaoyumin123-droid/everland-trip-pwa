@@ -105,7 +105,7 @@ export function initDatabase() {
   insertSetting.run('next_meet_date', '2026-12-19');
   insertSetting.run('next_meet_label', '下次见面');
 
-  // 默认双人档案：小朴（首尔）与爱宝（示例城市）
+  // 默认双人档案：小朴（首尔）与爱宝（上海）
   const memberCount = db
     .prepare('SELECT COUNT(*) as cnt FROM members')
     .get() as { cnt: number };
@@ -132,7 +132,7 @@ export function initDatabase() {
     insertMember.run(
       'partner',
       '爱宝',
-      '示例城市',
+      '上海',
       'Asia/Shanghai',
       22.817,
       108.3665,
@@ -180,7 +180,7 @@ export function initDatabase() {
       .run(
         'partner',
         '/uploads/welcome-meal.svg',
-        '示例城市的老友粉太香了，下次你回来带你去吃！',
+        '上海的老友粉太香了，下次你回来带你去吃！',
         '舒记老友粉(七星路总店)',
         'Example City市青秀区七星路',
         22.8112,
