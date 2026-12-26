@@ -324,18 +324,17 @@ export function resetDemoData(): BootstrapPayload {
 
 const CITY_PRESETS: Record<string, { timezone: string; temp: number; lat: number; lng: number }> = {
   首尔: { timezone: 'Asia/Seoul', temp: 8, lat: 37.5665, lng: 126.978 },
-  上海: { timezone: 'Asia/Shanghai', temp: 21, lat: 22.817, lng: 108.3665 },
   北京: { timezone: 'Asia/Shanghai', temp: 5, lat: 39.9042, lng: 116.4074 },
   上海: { timezone: 'Asia/Shanghai', temp: 14, lat: 31.2304, lng: 121.4737 },
   东京: { timezone: 'Asia/Tokyo', temp: 12, lat: 35.6762, lng: 139.6503 },
 };
 
 const DEMO_PLACES: PlaceCandidate[] = [
-  { name: 'Business Administration明伦校区', address: '서울특별시 종로구 성균관로 25-2', lat: 37.5882, lng: 126.9937 },
+  { name: '首尔明伦洞咖啡街', address: '서울특별시 종로구 성균관로 25-2', lat: 37.5882, lng: 126.9937 },
   { name: '明洞韩牛烤肉', address: '서울특별시 중구 명동길 35', lat: 37.5636, lng: 126.9849 },
   { name: '弘大延南洞咖啡厅', address: '서울특별시 마포구 연남동 228', lat: 37.5618, lng: 126.9255 },
-  { name: '上海中山路老友粉', address: 'Example City市兴宁区中山路 66 号', lat: 22.8152, lng: 108.3168 },
-  { name: '上海青秀山风景区', address: 'Example City市青秀区凤岭南路 6-6 号', lat: 22.7905, lng: 108.3902 },
+  { name: '上海外滩观景台', address: '上海市黄浦区中山东一路', lat: 31.2400, lng: 121.4903 },
+  { name: '上海安福路咖啡馆', address: '上海市徐汇区安福路 195 号', lat: 31.2136, lng: 121.4418 },
   { name: '上海万象城', address: 'Example City市青秀区民族大道 136 号', lat: 22.8117, lng: 108.3965 },
 ];
 
